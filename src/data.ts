@@ -1,5 +1,6 @@
 export const PHONE = "+94 70 100 9029";
 export const PHONE_HREF = "tel:+94701009029";
+export const WHATSAPP_HREF = "https://wa.me/94701009029";
 
 export const stats = [
   { value: 120, suffix: "+", label: "Projects delivered" },

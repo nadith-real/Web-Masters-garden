@@ -28,7 +28,7 @@ import Testimonials from "../components/Testimonials";
 /* ================= HERO ================= */
 function Hero() {
   return (
-    <section className="grain relative overflow-hidden pt-32 sm:pt-40">
+    <section id="home-hero" className="grain relative overflow-hidden pt-32 sm:pt-40">
       <Leaf className="absolute -left-10 top-40 h-64 rotate-[-30deg] text-sage/60 animate-sway" />
       <Leaf className="absolute right-[-30px] top-[52%] h-48 rotate-[40deg] text-mint animate-sway" />
 
@@ -66,12 +66,12 @@ function Hero() {
               Start your project
               <Arrow className="h-5 w-5 transition group-hover:translate-x-1" />
             </button>
-            <button
-              onClick={() => goHome("work")}
-              className="inline-flex items-center gap-2 rounded-full border border-forest/25 px-7 py-4 font-medium text-forest transition hover:border-forest hover:bg-forest/5"
+            <a
+              href={PHONE_HREF}
+              className="inline-flex items-center gap-2 rounded-full bg-marigold px-7 py-4 font-medium text-forest shadow-lg shadow-marigold/25 transition hover:-translate-y-0.5 hover:bg-[#f5c354]"
             >
-              View our work
-            </button>
+              <Phone className="h-4 w-4" /> Call us
+            </a>
           </div>
         </div>
 

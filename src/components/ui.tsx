@@ -155,6 +155,14 @@ export function Phone({ className }: { className?: string }) {
     </svg>
   );
 }
+export function WhatsApp({ className }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round" className={className}>
+      <path d="M20.5 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.2-4.7A8.5 8.5 0 1 1 20.5 11.5Z" />
+      <path d="M8.5 8.5c.5 2.5 2.5 4.5 5 5l1-1.2 2 .8c-.2 1.2-1.2 2-2.5 2-3.5-.5-6.5-3.5-7-7 0-1.3.8-2.3 2-2.5l.8 2-1.3.9Z" />
+    </svg>
+  );
+}
 export function Check({ className }: { className?: string }) {
   return (
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2.2} strokeLinecap="round" strokeLinejoin="round" className={className}>
