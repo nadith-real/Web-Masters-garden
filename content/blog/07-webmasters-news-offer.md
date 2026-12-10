@@ -106,7 +106,7 @@ Four steps, none of them heavy:
 
 ## Claim the offer
 
-Webmasters Garden designs and builds websites that grow with the business: custom, fast, search-ready, and built to convert. We're a small studio: **120+ projects delivered over 8+ years**, a 98% client-satisfaction rate we actually track, and a process we keep unglamorous on purpose.
+Webmasters Garden designs and builds websites that grow with the business: custom, fast, search-ready, and built to convert. We're a small studio: **120+ projects delivered over 8+ years**, and a process we keep unglamorous on purpose.
 
 For a limited time, **web development services are 60% off** (promo ends 31 December 2026), and every project starts with a **free quote**.
 

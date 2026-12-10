@@ -45,7 +45,7 @@ That planting is a distribution problem. Almost nobody has a Tuesday traffic pro
 
 **A chalkboard outside.** Reaches the people already walking past. Doesn't reach the person two streets away deciding between a sandwich at their desk and a walk to you.
 
-**A "weekly specials" post.** Posted once, seen by 6% of followers, buried by Thursday. The offer existed; the offer wasn't findable.
+**A "weekly specials" post.** Posted once, seen by a small slice of followers, buried by Thursday. The offer existed; the offer wasn't findable.
 
 None of these fails because the idea is bad. They fail because they're **ephemeral** — they live and die in a feed, in a moment nobody was looking.
 
@@ -126,6 +126,6 @@ Yes. The mechanic is the same: a specific, dated, findable reason to come in on 
 
 ---
 
-*Story note: the café in the ad and this article is an illustrative composite. We describe a mechanism, not a named client's results.*
+*Story note: this series describes scenarios assembled from patterns we see in hospitality websites — not a named client case study. When we publish a real one, it will carry the client's name and their own numbers.*
 
 *Keep reading: [Getting found online](/blog/restaurant-found-online) · [Reviving a dead Tuesday at the pub](/blog/pub-dead-tuesdays)*

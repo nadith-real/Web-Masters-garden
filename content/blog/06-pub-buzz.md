@@ -136,6 +136,6 @@ The loop is cheap. A named night, a current page, and a review habit cost more a
 
 ---
 
-*Story note: the pub and owner in the ad and this article are illustrative composites. No named client results or footfall figures are claimed.*
+*Story note: this series describes scenarios assembled from patterns we see in hospitality websites — not a named client case study. When we publish a real one, it will carry the client's name and their own numbers.*
 
 *Keep reading: [Reviving a dead Tuesday](/blog/pub-dead-tuesdays) · [Restaurants that get found](/blog/restaurant-found-online)*

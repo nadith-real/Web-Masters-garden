@@ -100,7 +100,7 @@ Open your own website on your phone. Use mobile data, not office wifi. Then:
 - **Time it.** From tapping the link to seeing a room and a rate. Count the seconds honestly.
 - **Try to book.** As a stranger. With no account, no saved details, one thumb.
 - **Kill the signal.** Switch to 3G for thirty seconds. Does the page still work, or does it become a grey rectangle?
-- **Search for your own rates.** Are they different from what the booking platforms show? A guest who finds a £20 gap will not call to ask why.
+- **Search for your own rates.** Are they different from what the booking platforms show? A guest who spots a few thousand rupees of difference will not call to ask why.
 - **Look for the escape hatch.** Is there a WhatsApp or call option for someone who hates forms?
 - **Read the confirmation.** What does the guest receive, and how fast? Silence after a booking request is where trust dies.
 
@@ -139,6 +139,6 @@ No, and any agency that guarantees occupancy is selling you something they don't
 
 ---
 
-*Story note: the owner in this series is an illustrative composite, built from patterns in hospitality websites. No named client figures or results are claimed.*
+*Story note: this series describes scenarios assembled from patterns we see in hospitality websites — not a named client case study. When we publish a real one, it will carry the client's name and their own numbers.*
 
 *Keep reading: [Why guests find you and still don't book](/blog/booking-journey-leak) · [How a family restaurant got found online](/blog/restaurant-found-online)*

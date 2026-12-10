@@ -141,6 +141,6 @@ No one can promise occupancy. What fixing the leak does is stop wasting the visi
 
 ---
 
-*Story note: the property and owner in the ad and this article are illustrative composites. We describe mechanisms and patterns, not named client results.*
+*Story note: this series describes scenarios assembled from patterns we see in hospitality websites — not a named client case study. When we publish a real one, it will carry the client's name and their own numbers.*
 
 *Keep reading: [What that hotel actually changed](/blog/hotel-booking-path-fix) · [The weekday slump, solved](/blog/cafe-weekday-slump)*

@@ -49,7 +49,7 @@ Almost every new guest arrives through one of these. If any one of them is broke
 
 ### Door 1: The map
 
-Most people searching for food on a phone are shown a map before they're shown a website. That map listing is not a profile you "set up once." It's a living entry: photos, hours, menu link, reviews, and whether you're currently open.
+When someone searches for food on a phone, the map usually arrives before the website does. That map listing is not a profile you "set up once." It's a living entry: photos, hours, menu link, reviews, and whether you're currently open.
 
 Three failures sink restaurants here constantly:
 
@@ -129,6 +129,6 @@ Often yes. Many restaurants need a rebuilt menu page, a fixed booking path, and 
 
 ---
 
-*Story note: the restaurant and owner in the ad and this article are illustrative composites. No named client results are claimed.*
+*Story note: this series describes scenarios assembled from patterns we see in hospitality websites — not a named client case study. When we publish a real one, it will carry the client's name and their own numbers.*
 
 *Keep reading: [Why your site loses bookings](/blog/booking-journey-leak) · [Filling the quiet weekdays](/blog/cafe-weekday-slump)*

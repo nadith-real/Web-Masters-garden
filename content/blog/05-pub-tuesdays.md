@@ -128,6 +128,6 @@ It removes the most common reason people stay home: not knowing whether somethin
 
 ---
 
-*Story note: the pub and manager in the ad and this article are illustrative composites. No attendance figures or named client results are claimed.*
+*Story note: this series describes scenarios assembled from patterns we see in hospitality websites — not a named client case study. When we publish a real one, it will carry the client's name and their own numbers.*
 
 *Keep reading: [Filling the weekday slump](/blog/cafe-weekday-slump) · [How a pub gets people talking](/blog/pub-get-people-talking)*
