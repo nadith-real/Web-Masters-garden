@@ -220,11 +220,11 @@ export default function Testimonials() {
           <div className="flex items-center gap-6">
             <div>
               <p className="font-display text-5xl font-medium text-forest">{avg}</p>
-              <Stars n={5} className="mt-1 text-marigold" />
+              <Stars n={Math.round(Number(avg))} className="mt-1 text-marigold" />
             </div>
             <div className="h-12 w-px bg-forest/15" />
             <p className="max-w-[9rem] text-sm leading-snug text-ink/60">
-              average rating across 60+ client reviews
+              average rating across {reviews.length} client reviews
             </p>
           </div>
         </Reveal>

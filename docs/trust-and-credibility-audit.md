@@ -36,6 +36,13 @@ This is worse than a design flaw because it's a **falsifiable** claim. One searc
 - **Option B (strongest, needs work):** replace with real reviews. Even five real ones beat ten invented ones. If you have WhatsApp messages from happy clients, ask three of them for a one-line quote and permission to use their name and business. That's an afternoon of messages and it outperforms everything on the page.
 - **Option C (if the projects are real but the numbers aren't):** keep the names and companies, delete every number, and quote the qualitative part only — "the handover was the best part of the whole project."
 
+
+### A1b. The reviews section refutes itself *(critical — fixed in code, claim still yours)*
+
+`src/components/Testimonials.tsx:227` prints *"average rating across **60+** client reviews"* while `:293` prints *"**10** reviews and counting"* on the same screen. Ten reviews exist. Any visitor who reads both lines has caught a false claim about your own record without doing any research.
+
+I have patched the copy so the number is generated from the data and the star row reflects the real average, which makes the contradiction impossible to reintroduce. Whether the ten reviews themselves are real is Decision 1 in `solutions-plan.md`.
+
 ### A2. The same problem in the case studies *(critical)*
 
 `src/data.ts:240–350` — four case studies for **Lumina Fashion, Nova Analytics, Evergreen Realty, Pulse Fitness**, each with an overview, goals, a build list, and a "results" paragraph ("saw improved conversion rates and a significant drop in page load times").
