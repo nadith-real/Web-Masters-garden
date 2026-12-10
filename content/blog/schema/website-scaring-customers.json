@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I know if my website is costing me customers?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "If you can't answer \"what do you sell and what should I do next?\" within eight seconds on a phone, it is. Add a slow load time or missing contact details and the effect compounds."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need a full redesign or just fixes?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Often just fixes: a faster build, a cleared-up homepage, real proof, and one clear action. We only recommend a redesign when the platform or structure blocks the fix."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does a redesign take?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A focused marketing site usually takes two to four weeks from approved content. Larger builds with stores or booking systems take longer, and the timeline is agreed in writing."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will a redesign hurt my Google rankings?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A properly built redesign improves them. We preserve URLs where it matters, set up redirects, keep the content that earns traffic, and fix the technical foundations."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if I don't have photos or copy?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We can work with what exists and guide you on what to gather. Good structure and honest wording matter more than a photoshoot."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the 60% discount real?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. It applies to web development services booked during the promo window, with the discount shown clearly on your quote. Terms apply."
+      }
+    }
+  ]
+}

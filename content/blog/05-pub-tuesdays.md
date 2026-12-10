@@ -14,6 +14,13 @@ ad_headline: "TUESDAY NIGHTS USED TO BE DEAD. NOT ANYMORE."
 ad_cta: "READ THE FULL STORY →"
 cta: "Free events-page audit + project quote"
 read_time: "6 min"
+author: "Webmasters Garden"
+published: "2026-12-10"
+updated: "2026-12-10"
+promo_ends: "2026-12-31"
+canonical: "https://webmasters.garden/blog/pub-dead-tuesdays"
+destination_url: "https://webmasters.garden/blog/pub-dead-tuesdays"
+og_image: "https://webmasters.garden/ads/post-05-pub-tuesdays.png"
 ---
 
 # Dead Tuesdays: The One Switch That Fixed a Pub's Quietest Night
@@ -96,9 +103,9 @@ Do this before you spend money on anything:
 
 ## If you'd rather we build it
 
-We build events pages that update in minutes: dated listings, recurring named nights, reservation forms, structured data, and share cards that look right in a group chat. Free audit first, then a **free project quote** — and right now our web development services are **60% off for a limited time** (promo ends [PROMO END DATE]).
+We build events pages that update in minutes: dated listings, recurring named nights, reservation forms, structured data, and share cards that look right in a group chat. Free audit first, then a **free project quote** — and right now our web development services are **60% off for a limited time** (promo ends 31 December 2026).
 
-**WhatsApp us** with your quietest night and what usually happens on it. We'll tell you whether the fix is the page or the programme.
+[**WhatsApp us**](https://wa.me/94701009029) with your quietest night and what usually happens on it. We'll tell you whether the fix is the page or the programme.
 
 ---
 

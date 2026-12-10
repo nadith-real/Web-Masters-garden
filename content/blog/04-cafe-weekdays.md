@@ -14,6 +14,13 @@ ad_headline: "OUR TABLES USED TO SIT EMPTY EVERY WEEKDAY…"
 ad_cta: "THE FULL STORY →"
 cta: "Free weekday-revenue audit + project quote"
 read_time: "6 min"
+author: "Webmasters Garden"
+published: "2026-12-10"
+updated: "2026-12-10"
+promo_ends: "2026-12-31"
+canonical: "https://webmasters.garden/blog/cafe-weekday-slump"
+destination_url: "https://webmasters.garden/blog/cafe-weekday-slump"
+og_image: "https://webmasters.garden/ads/post-04-cafe-weekdays.png"
 ---
 
 # The Weekday Slump: How a Café Fills Monday to Thursday
@@ -94,9 +101,9 @@ Before you change anything, gather evidence:
 
 ## Where to go from here
 
-We build "today" pages, pre-order flows, and WhatsApp lists for cafés and small restaurants — small, fast pieces of work that pay for themselves in weekday covers rather than in applause. You get a **free project quote** first, and our web development services are **60% off for a limited time** (promo ends [PROMO END DATE]).
+We build "today" pages, pre-order flows, and WhatsApp lists for cafés and small restaurants — small, fast pieces of work that pay for themselves in weekday covers rather than in applause. You get a **free project quote** first, and our web development services are **60% off for a limited time** (promo ends 31 December 2026).
 
-**Send us a WhatsApp** with your quietest day and your best-selling item. We'll sketch what your weekday page should say.
+[**Send us a WhatsApp**](https://wa.me/94701009029) with your quietest day and your best-selling item. We'll sketch what your weekday page should say.
 
 ---
 

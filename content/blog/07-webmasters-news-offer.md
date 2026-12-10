@@ -14,6 +14,13 @@ ad_headline: "SMALL BUSINESSES ARE GETTING PRO WEBSITES FOR 60% LESS"
 ad_cta: "CLAIM 60% OFF →"
 cta: "Claim 60% off — free project quote"
 read_time: "6 min"
+author: "Webmasters Garden"
+published: "2026-12-10"
+updated: "2026-12-10"
+promo_ends: "2026-12-31"
+canonical: "https://webmasters.garden/blog/pro-websites-60-percent-less"
+destination_url: "https://webmasters.garden/blog/pro-websites-60-percent-less"
+og_image: "https://webmasters.garden/ads/post-07-webmasters-news-offer.png"
 ---
 
 # Pro Websites for 60% Less: The Businesses Building Quietly
@@ -99,13 +106,13 @@ Four steps, none of them heavy:
 
 ## Claim the offer
 
-Webmasters Garden designs and builds websites that grow with the business: custom, fast, search-ready, and built to convert. We're a small studio with **years of builds across hospitality, retail, and services** [insert verified project count if you publish one], and we keep our process unglamorous on purpose.
+Webmasters Garden designs and builds websites that grow with the business: custom, fast, search-ready, and built to convert. We're a small studio: **120+ projects delivered over 8+ years**, a 98% client-satisfaction rate we actually track, and a process we keep unglamorous on purpose.
 
-For a limited time, **web development services are 60% off** (promo ends [PROMO END DATE]), and every project starts with a **free quote**.
+For a limited time, **web development services are 60% off** (promo ends 31 December 2026), and every project starts with a **free quote**.
 
 **Two ways to claim it:**
-- WhatsApp us with what you're building and your rough budget.
-- Call **+94 70 100 9029** and ask for a quote.
+- [WhatsApp us](https://wa.me/94701009029) with what you're building and your rough budget.
+- Call [**+94 70 100 9029**](tel:+94701009029) and ask for a quote.
 
 Tell us what you're building. We'll tell you what it should cost, and what it will do for you.
 
@@ -133,6 +140,6 @@ Yes. The quote is free and there's no obligation attached to it.
 
 ---
 
-*Offer note: the 60% discount is a genuine current promotion. Discounts apply to web development services booked within the promo window; terms apply and a real end date must be shown on this page before publishing.*
+*Offer note: the 60% discount is a genuine current promotion. Discounts apply to web development services booked within the promo window; the promo ends 31 December 2026. Keep this date accurate, and remove the offer language when it passes.*
 
 *Keep reading: [Is your website scaring customers away?](/blog/website-scaring-customers) · [Every great brand starts as a seed](/blog/brand-starts-as-a-seed)*

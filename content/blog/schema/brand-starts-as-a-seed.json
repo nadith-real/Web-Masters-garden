@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What does \"premium web design\" include that a cheap template doesn't?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Positioning work, custom design, hand-built front-end, performance and SEO foundations, and a conversion path designed around your customer. A template gives you a layout; this gives you an argument."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you work with businesses outside Sri Lanka?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. We work remotely with clients internationally, and the quote, timeline, and communication are the same process regardless of location."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does a project cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It depends on scope — a marketing site and a booking platform are different animals. The quote is free, fixed, and itemised, with the 60% discount shown clearly."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I start with something small?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Absolutely. Many clients start with a focused landing page or a single rebuilt section, then expand once the results justify it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you handle e-commerce and bookings, or just design?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Both. Stores, booking systems, and web applications are core work, not add-ons."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens after launch?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You own everything. Optional care plans cover updates, security, hosting coordination, and changes."
+      }
+    }
+  ]
+}

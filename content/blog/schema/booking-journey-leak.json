@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I know if my booking page has a leak?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Set up step-by-step events in your analytics and look for the single biggest drop-off. If tracking isn't in place, five recorded mobile sessions will usually reveal it in under an hour."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the problem usually design or pricing?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "More often it's clarity: the guest can't tell quickly whether the room is available and what it truly costs. Design is how you fix clarity, but clarity is the goal."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need a whole new website to fix a leak?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Usually not. Most leaks are fixable inside the existing site: the rate display, the date picker, the checkout steps, the enquiry response time. A rebuild is for when the platform blocks the fix."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What's a realistic timeline?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Diagnosis takes days. Fixes range from a single afternoon to a few weeks. A full rebuild of a booking journey typically runs two to four weeks."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will fixing the leak guarantee more bookings?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No one can promise occupancy. What fixing the leak does is stop wasting the visitors you already have, which is the cheapest growth available to any hotel."
+      }
+    }
+  ]
+}

@@ -14,6 +14,13 @@ ad_headline: "IS YOUR WEBSITE SCARING CUSTOMERS AWAY?"
 ad_cta: "FIX IT NOW →"
 cta: "Fix it now — free audit and quote"
 read_time: "6 min"
+author: "Webmasters Garden"
+published: "2026-12-10"
+updated: "2026-12-10"
+promo_ends: "2026-12-31"
+canonical: "https://webmasters.garden/blog/website-scaring-customers"
+destination_url: "https://webmasters.garden/blog/website-scaring-customers"
+og_image: "https://webmasters.garden/ads/post-09-webmasters-painpoint.png"
 ---
 
 # Is Your Website Scaring Customers Away?
@@ -111,11 +118,11 @@ If they can't answer all four, neither can your customers. That's the entire aud
 
 ## Fix it now
 
-We audit websites for free and tell you plainly what's costing you customers — and what isn't worth fixing. If a redesign is the right answer, you get a **free project quote**, and right now our web development services are **60% off for a limited time** (promo ends [PROMO END DATE]).
+We audit websites for free and tell you plainly what's costing you customers — and what isn't worth fixing. If a redesign is the right answer, you get a **free project quote**, and right now our web development services are **60% off for a limited time** (promo ends 31 December 2026).
 
 **What to send us:** your website URL, what you sell, and the one thing customers always ask before buying. We'll come back with an honest read and a fixed price.
 
-WhatsApp us, or call **+94 70 100 9029**.
+[WhatsApp us](https://wa.me/94701009029), or call [**+94 70 100 9029**](tel:+94701009029).
 
 Your website is your first impression. Make it a good one.
 
@@ -143,6 +150,6 @@ Yes. It applies to web development services booked during the promo window, with
 
 ---
 
-*Offer note: the 60% discount is a genuine current promotion on web development services. A real promo end date must be shown before publishing.*
+*Offer note: the 60% discount is a genuine current promotion on web development services. This page states the end date: 31 December 2026. Keep it accurate, and retire the offer language when the date passes.*
 
 *Keep reading: [Pro websites for 60% less](/blog/pro-websites-60-percent-less) · [Why your hotel's booking journey leaks](/blog/booking-journey-leak)*

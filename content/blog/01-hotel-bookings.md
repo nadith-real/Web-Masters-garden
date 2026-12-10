@@ -14,6 +14,13 @@ ad_headline: "MY ROOMS WERE EMPTY. NOW WE'RE FULLY BOOKED?!"
 ad_cta: "SEE WHAT CHANGED →"
 cta: "Free booking-path audit + project quote"
 read_time: "6 min"
+author: "Webmasters Garden"
+published: "2026-12-10"
+updated: "2026-12-10"
+promo_ends: "2026-12-31"
+canonical: "https://webmasters.garden/blog/hotel-booking-path-fix"
+destination_url: "https://webmasters.garden/blog/hotel-booking-path-fix"
+og_image: "https://webmasters.garden/ads/post-01-hotel-bookings.png"
 ---
 
 # Empty Rooms, Full Weekends: What That One Quiet Change Actually Was
@@ -103,11 +110,11 @@ Write down every place you hesitated. Each hesitation is a booked room that went
 
 If that audit made you uncomfortable, good. That discomfort is usually worth more than the website budget you were about to spend on ads.
 
-We rebuild booking journeys for hotels, resorts, and guesthouses: fast pages, honest rates, one-step booking, and a WhatsApp path for the guests who prefer a human. You get a **free project quote** before you commit to anything, and right now our web development services are **60% off for a limited time** (promo ends [PROMO END DATE]).
+We rebuild booking journeys for hotels, resorts, and guesthouses: fast pages, honest rates, one-step booking, and a WhatsApp path for the guests who prefer a human. You get a **free project quote** before you commit to anything, and right now our web development services are **60% off for a limited time** (promo ends 31 December 2026).
 
 **Two ways to start:**
-- Message us on WhatsApp with your property name and the dates you want to fill.
-- Or call **+94 70 100 9029** and describe your current booking flow in one sentence.
+- [Message us on WhatsApp](https://wa.me/94701009029) with your property name and the dates you want to fill.
+- Or call [**+94 70 100 9029**](tel:+94701009029) and describe your current booking flow in one sentence.
 
 We will tell you, plainly, whether the website is your bottleneck or something else is.
 

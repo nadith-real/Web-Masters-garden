@@ -14,6 +14,13 @@ ad_headline: "HOW DID THIS PUB GET EVERYONE TALKING AGAIN!?"
 ad_cta: "THE FULL STORY →"
 cta: "Free digital-presence audit + project quote"
 read_time: "6 min"
+author: "Webmasters Garden"
+published: "2026-12-10"
+updated: "2026-12-10"
+promo_ends: "2026-12-31"
+canonical: "https://webmasters.garden/blog/pub-get-people-talking"
+destination_url: "https://webmasters.garden/blog/pub-get-people-talking"
+og_image: "https://webmasters.garden/ads/post-06-pub-buzz.png"
 ---
 
 # How a Pub Gets Everyone Talking Again (It's a System)
@@ -104,9 +111,9 @@ What we can promise is narrower and more useful: **once someone is talking about
 
 ## If you want the loop built
 
-We build the digital half of word of mouth for pubs and venues: share-ready event pages, table and function bookings, review prompts, photo walls, and a front page that looks alive. Audit is free, and the **project quote is free** — and our web development services are **60% off for a limited time** (promo ends [PROMO END DATE]).
+We build the digital half of word of mouth for pubs and venues: share-ready event pages, table and function bookings, review prompts, photo walls, and a front page that looks alive. Audit is free, and the **project quote is free** — and our web development services are **60% off for a limited time** (promo ends 31 December 2026).
 
-**Message us on WhatsApp** with the one night you want people talking about. We'll show you what the page should look like.
+[**Message us on WhatsApp**](https://wa.me/94701009029) with the one night you want people talking about. We'll show you what the page should look like.
 
 ---
 

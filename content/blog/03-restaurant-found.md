@@ -14,6 +14,13 @@ ad_headline: "WE WERE INVISIBLE ONLINE. NOW PEOPLE ARE FINDING US?"
 ad_cta: "SEE WHAT CHANGED →"
 cta: "Free local-visibility audit + project quote"
 read_time: "6 min"
+author: "Webmasters Garden"
+published: "2026-12-10"
+updated: "2026-12-10"
+promo_ends: "2026-12-31"
+canonical: "https://webmasters.garden/blog/restaurant-found-online"
+destination_url: "https://webmasters.garden/blog/restaurant-found-online"
+og_image: "https://webmasters.garden/ads/post-03-restaurant-found.png"
 ---
 
 # Invisible Online, Full on Fridays: How a Restaurant Gets Found
@@ -97,9 +104,9 @@ Write down the first thing that made you wince. That is your starting point.
 
 ## If you'd rather we do the looking
 
-We audit restaurant and café visibility for free: map listing, menu experience, review loop, and reservation path. You'll get a plain-written list of what's broken and what it's costing you, before any money changes hands. Then a **free project quote** — and our web development services are **60% off for a limited time** (promo ends [PROMO END DATE]).
+We audit restaurant and café visibility for free: map listing, menu experience, review loop, and reservation path. You'll get a plain-written list of what's broken and what it's costing you, before any money changes hands. Then a **free project quote** — and our web development services are **60% off for a limited time** (promo ends 31 December 2026).
 
-**Message us on WhatsApp** with your restaurant name and the neighbourhood you want to be found in. Or call **+94 70 100 9029**.
+[**Message us on WhatsApp**](https://wa.me/94701009029) with your restaurant name and the neighbourhood you want to be found in. Or call [**+94 70 100 9029**](tel:+94701009029).
 
 ---
 

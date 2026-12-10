@@ -14,6 +14,13 @@ ad_headline: "GUESTS FIND US… SO WHY DOES NOBODY BOOK?"
 ad_cta: "READ THE FULL STORY →"
 cta: "Free booking-journey teardown"
 read_time: "7 min"
+author: "Webmasters Garden"
+published: "2026-12-10"
+updated: "2026-12-10"
+promo_ends: "2026-12-31"
+canonical: "https://webmasters.garden/blog/booking-journey-leak"
+destination_url: "https://webmasters.garden/blog/booking-journey-leak"
+og_image: "https://webmasters.garden/ads/post-02-hotel-leak.png"
 ---
 
 # Guests Find You, Then Leave: Hunting the Silent Booking Leak
@@ -109,9 +116,9 @@ Whichever of the three felt worst is where the money is.
 
 ## If you'd rather we look
 
-We run free booking-journey teardowns: we go through your path on mobile, name the leaks we can see, and tell you which ones are worth fixing before you spend anything on a rebuild. Then, if a rebuild is genuinely the answer, you get a **free project quote** — and our web development services are **60% off for a limited time** (promo ends [PROMO END DATE]).
+We run free booking-journey teardowns: we go through your path on mobile, name the leaks we can see, and tell you which ones are worth fixing before you spend anything on a rebuild. Then, if a rebuild is genuinely the answer, you get a **free project quote** — and our web development services are **60% off for a limited time** (promo ends 31 December 2026).
 
-**Start here:** WhatsApp us your property name and the one step you suspect. We'll tell you honestly if you're right.
+**Start here:** [WhatsApp us](https://wa.me/94701009029) your property name and the one step you suspect. We'll tell you honestly if you're right.
 
 ---
 

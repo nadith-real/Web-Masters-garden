@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Do I need a new website, or can you fix my current one?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Often the fix is surgical: a rebuilt booking page, a faster homepage, and a clearer rate display. We only recommend a full rebuild when the platform itself is the ceiling."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will a new site stop guests booking through third-party platforms?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not entirely, and it shouldn't. The goal is that guests who find you directly can finish the booking directly. Direct bookings carry no commission, so even a modest shift is worth real money."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does a booking-journey rebuild take?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A focused rebuild of the booking path typically runs two to four weeks, depending on photography, rate structure, and how many rooms and rate plans need to be configured."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you build for small guesthouses, not just resorts?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. A nine-room guesthouse with a clean, fast booking page will usually outperform a large property with a confusing one."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "The ad mentioned \"fully booked.\" Is that a guaranteed outcome?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No, and any agency that guarantees occupancy is selling you something they don't control. What we control is the path. What you control is the offer, the season, and the experience."
+      }
+    }
+  ]
+}

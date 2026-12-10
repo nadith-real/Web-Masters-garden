@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Will a weekday offer cannibalise my weekend trade?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Only if it's identical. Keep weekday offers weekday-specific (pre-order lunch, quiet-hour pricing, office bundles) and your weekend pricing stays intact."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need online ordering to do this?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not necessarily. A pre-order form plus WhatsApp confirmation works well for small cafés. Full ordering makes sense once volume justifies the setup."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How often should the offer change?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Weekly rotation is the sweet spot. Daily is better if you have the energy and someone who can update it in thirty seconds."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if I only have one location and a small following?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Local beats large every time. Two hundred people within a kilometre, who opted in, will out-earn a national following that never walks past your door."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can this work for a fine-dining restaurant, not just a café?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The mechanic is the same: a specific, dated, findable reason to come in on a slow night — a set menu, a wine evening, a chef's table."
+      }
+    }
+  ]
+}

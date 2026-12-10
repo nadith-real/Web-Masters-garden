@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How long does it take to build word of mouth?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A single good ritual can start conversations within a week. A steady reputation usually takes a few months of consistent nights, reviews, and replies."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need to be on every social platform?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. One platform done consistently, plus a website that confirms what people hear, beats five neglected accounts."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What's the most common mistake venues make online?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Stale information. An events page with last month's gig on it tells a stranger the venue might not be open at all."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can you help with the physical side, like the photo wall?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We can design the assets and the prompts — signage, QR codes, photo spots — and the digital mirror of them. The wall itself is a hardware-store afternoon."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will this work for a small local pub with no marketing budget?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The loop is cheap. A named night, a current page, and a review habit cost more attention than money."
+      }
+    }
+  ]
+}

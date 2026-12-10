@@ -14,6 +14,13 @@ ad_headline: "60% OFF · WEB DEVELOPMENT SERVICES · FREE PROJECT QUOTE"
 ad_cta: "GET A FREE QUOTE →"
 cta: "Free project quote — 60% off web development"
 read_time: "6 min"
+author: "Webmasters Garden"
+published: "2026-12-10"
+updated: "2026-12-10"
+promo_ends: "2026-12-31"
+canonical: "https://webmasters.garden/blog/brand-starts-as-a-seed"
+destination_url: "https://webmasters.garden/blog/brand-starts-as-a-seed"
+og_image: "https://webmasters.garden/ads/post-08-webmasters-brand-offer.png"
 ---
 
 # Every Great Brand Starts as a Seed
@@ -94,7 +101,7 @@ Describe your idea in three sentences. Not polished, not a pitch — just what i
 
 If it's not ready to build, we'll tell you what's missing. A good studio should be willing to say "not yet."
 
-**Get your free quote:** WhatsApp us, or call **+94 70 100 9029**. Promo ends [PROMO END DATE].
+**Get your free quote:** [WhatsApp us](https://wa.me/94701009029), or call [**+94 70 100 9029**](tel:+94701009029). Promo ends 31 December 2026.
 
 Plant the idea. We'll grow it.
 
@@ -122,6 +129,6 @@ You own everything. Optional care plans cover updates, security, hosting coordin
 
 ---
 
-*Offer note: the 60% discount is a genuine current promotion on web development services, subject to agreed scope and terms. A real promo end date must be published with this page.*
+*Offer note: the 60% discount is a genuine current promotion on web development services, subject to agreed scope and terms. This page states the end date: 31 December 2026. Keep it accurate, and retire the offer language when the date passes.*
 
 *Keep reading: [Pro websites for 60% less](/blog/pro-websites-60-percent-less) · [Is your website scaring customers away?](/blog/website-scaring-customers)*
