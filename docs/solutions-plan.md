@@ -129,7 +129,7 @@ Same economics, no "60% off what?" question. But you must then change the number
 
 ## Decision 4 — Identity and contact
 
-The site currently offers one mobile number, a copy-to-clipboard button, and no email or address. Fix it in four small pieces.
+The site originally offered one mobile number and a copy-to-clipboard button, with no email or address. **The owner's decision is WhatsApp-only — no email address is published.** So the fixes below are about making WhatsApp a real written channel, not just a phone number.
 
 ### 4a. A trust block in the footer
 
@@ -141,11 +141,18 @@ Webmasters Garden · [Registered business name]
 hello@webmasters.garden · +94 70 100 9029
 ```
 
-If you don't have a registration number, publish the city and a real email anyway. A city plus an email plus a phone is the minimum for "this is a real business".
+If you don't have a registration number, a city plus a phone plus a visible WhatsApp link is still the minimum for "this is a real business".
 
-### 4b. An email address that gets answered
+### 4b. Make WhatsApp behave like an inbox *(email removed by decision)*
 
-`hello@webmasters.garden` on Google Workspace or Zoho (free tier is fine). Put it in the header, footer, contact panel, and privacy policy (`Legal.tsx` currently says "Contact form: None"). **One inbox, checked twice a day, beats 24/7.**
+No email is published. That's a defensible choice, but it puts the whole written channel on WhatsApp, so treat it like one:
+
+- **WhatsApp Business profile** (free): business name, category, city, hours, website, and a greeting message that fires on first contact.
+- **Quick replies** for the four questions you always get: price range, timeline, what you need from them, and "can we call?".
+- **Catalogue** with the three service tiers, so the first reply is a link, not a request for information.
+- **A two-hour first-response habit** during business hours — the "one business day" promise on the site is the worst case, not the norm.
+
+Where email matters most is international clients who want to send a long brief at 11pm. The site's planner now hands them a pre-written brief they can send in one tap, which covers most of that need — but expect the occasional "do you have an email?" and answer honestly rather than deflecting.
 
 ### 4c. One-tap brief, instead of copy-to-clipboard
 
@@ -168,7 +175,7 @@ Keep "copy" as a secondary option for desktop users. This one change turns a dea
 
 Keep it in the footer only if someone genuinely answers at 3am. Otherwise:
 
-> **Replies within one working day** · WhatsApp, call or email
+> **Replies within one working day** · WhatsApp or call
 
 That's checkable, true, and it converts better — a specific promise beats an unverifiable one.
 

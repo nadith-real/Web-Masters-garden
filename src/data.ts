@@ -1,8 +1,6 @@
 export const PHONE = "+94 70 100 9029";
 export const PHONE_HREF = "tel:+94701009029";
 export const WHATSAPP_HREF = "https://wa.me/94701009029";
-export const EMAIL = "hello@webmasters.garden";
-export const EMAIL_HREF = `mailto:${EMAIL}`;
 // Single source of truth for the promo deadline. Change it here, nowhere else.
 export const PROMO_ENDS = "31 December 2026";
 
@@ -377,7 +375,7 @@ export const privacy: LegalDoc = {
     },
     {
       h: "Your Rights",
-      p: "Depending on your location, you may have rights to access, correct, delete, or restrict the processing of your personal data. To exercise any rights, please contact us using the phone number listed on our website.",
+      p: "Depending on your location, you may have rights to access, correct, delete, or restrict the processing of your personal data. To exercise any rights, please contact us on the phone number or WhatsApp listed on our website.",
     },
     {
       h: "Security",
@@ -393,7 +391,7 @@ export const privacy: LegalDoc = {
     },
     {
       h: "Contact Us",
-      p: `If you have questions about this Privacy Policy or our data practices, please contact us by phone: ${PHONE}`,
+      p: `If you have questions about this Privacy Policy or our data practices, please contact us by phone or WhatsApp: ${PHONE}`,
     },
   ],
 };
@@ -407,7 +405,7 @@ export const terms: LegalDoc = {
     },
     {
       h: "Services",
-      p: "webmasters.garden provides web design, web development, e-commerce, and related digital services. The exact scope, timeline, and fees for any project will be agreed in writing (for example by email or proposal) before work begins.",
+      p: "webmasters.garden provides web design, web development, e-commerce, and related digital services. The exact scope, timeline, and fees for any project will be agreed in writing (for example by WhatsApp or a written proposal) before work begins.",
     },
     {
       h: "Quotes and Payments",
@@ -447,7 +445,7 @@ export const terms: LegalDoc = {
     },
     {
       h: "Contact",
-      p: `For questions about these Terms, please contact us: ${PHONE}`,
+      p: `For questions about these Terms, please contact us by phone or WhatsApp: ${PHONE}`,
     },
   ],
 };

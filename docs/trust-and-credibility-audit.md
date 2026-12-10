@@ -69,7 +69,7 @@ I have patched the copy so the number is generated from the data and the star ro
 An international client's first instinct is *"how do I send a brief at 11pm without calling a stranger's mobile?"* A local client's first instinct is *"is this a real registered business or a guy with a phone?"* Both are reasonable, and both cost you the enquiry.
 
 **Fix (fast, cheap):**
-- Add a real email address (e.g. `hello@webmasters.garden`) in the header, footer, contact panel and privacy policy.
+- **Decision taken: WhatsApp only.** An email address was added, then removed at the owner's request. That makes WhatsApp the single written channel, so it has to *be* a channel: a WhatsApp Business profile with a greeting message, quick replies, and a catalogue of service tiers. Label it in words ("type instead of calling"), because a phone number alone reads as voice-only.
 - Add a real form or make the planner **send** the brief to WhatsApp with one tap instead of only copying it (`Home.tsx:536–544`).
 - Add one line of legal identity: business name, city, and registration number if you have one.
 - Change "24/7" to a claim you can keep — "Replies within one working day" beats "24/7" because it's checkable and true.
@@ -204,7 +204,7 @@ I left `src/data.ts` alone — the testimonials, case studies and stats are your
 | A1b self-refuting review count | **Fixed** — the count derives from data |
 | A2 invented case studies | **Fixed** — labelled self-initiated builds, with a `concept` flag to flip per project; outcome paragraphs rewritten as build scope |
 | A3 Lighthouse 100/100 badge | **Fixed** — now presented as a target ("Lighthouse target 90+"), not an achievement |
-| A4 no email, no identity, 24/7 | **Fixed** — email published with identity block, one-tap brief sending, "24/7" replaced with a one-business-day reply promise |
+| A4 no identity, 24/7, dead-end planner | **Fixed** — identity block in the footer, one-tap brief sending, "type instead of calling" WhatsApp path, "24/7" replaced with a one-business-day reply promise. Email deliberately not published (WhatsApp-only by request) |
 | A5 no price anchor | **Fixed** — itemised discount band with a worked, clearly-labelled example |
 | A6 conflicting statistics | **Fixed on site** — 120+, 8+, 24h, 2–4 weeks; ad captions still need the §6 rewrite |
 | A7 no third-party proof | **Open** — Google Business Profile and real reviews need you |

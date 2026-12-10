@@ -8,7 +8,7 @@ const glance: Record<string, { label: string; value: string; sub: string }[]> = 
     { label: "Last updated", value: LAST_UPDATED, sub: "Reviewed on every change" },
     { label: "Applies to", value: "This website", sub: "webmasters.garden" },
     { label: "Data collected", value: "Limited", sub: "Contact + technical data" },
-    { label: "How to reach us", value: "Email or phone", sub: "Both published on site" },
+    { label: "How to reach us", value: "WhatsApp or phone", sub: "Both published on site" },
   ],
   terms: [
     { label: "Last updated", value: LAST_UPDATED, sub: "Reviewed on every change" },

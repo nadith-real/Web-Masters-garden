@@ -1,8 +1,6 @@
 import { useState } from "react";
 import { cn } from "../utils/cn";
 import {
-  EMAIL,
-  EMAIL_HREF,
   PHONE,
   PHONE_HREF,
   PROMO_ENDS,
@@ -111,7 +109,7 @@ function Hero() {
 /* ================= PROMO BAND ================= */
 function Promo() {
   return (
-    <section className="relative overflow-hidden border-y border-forest/10 bg-forest py-14 text-paper">
+    <section id="promo" className="relative scroll-mt-20 overflow-hidden border-y border-forest/10 bg-forest py-14 text-paper">
       <div className="absolute -right-24 -top-24 h-64 w-64 rounded-full bg-moss/40 blur-3xl" />
       <div className="relative mx-auto grid max-w-6xl gap-8 px-6 md:grid-cols-[1.1fr_1fr] md:items-center">
         <div>
@@ -522,9 +520,16 @@ function Contact() {
           <ul className="mt-10 space-y-3 text-paper/70">
             <li className="flex items-center gap-3">
               <span className="flex h-9 w-9 items-center justify-center rounded-full bg-paper/10">
-                <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth={1.7} strokeLinecap="round" strokeLinejoin="round"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3 7 9 6 9-6" /></svg>
+                <WhatsApp className="h-4 w-4" />
               </span>
-              <a href={EMAIL_HREF} className="underline decoration-paper/25 underline-offset-4 hover:text-marigold">{EMAIL}</a>
+              <a
+                href={WHATSAPP_HREF}
+                target="_blank"
+                rel="noreferrer"
+                className="underline decoration-paper/25 underline-offset-4 hover:text-marigold"
+              >
+                WhatsApp {PHONE} — type instead of calling
+              </a>
             </li>
             <li className="flex items-center gap-3">
               <span className="flex h-9 w-9 items-center justify-center rounded-full bg-paper/10">

@@ -29,7 +29,6 @@ SITE = "https://webmasters.garden"
 PHONE = "+94 70 100 9029"
 PHONE_HREF = "tel:+94701009029"
 WA = "https://wa.me/94701009029"
-EMAIL = "hello@webmasters.garden"
 PROMO_ENDS = "31 December 2026"
 BUILT = date.today().isoformat()
 
@@ -230,7 +229,7 @@ def page(title: str, desc: str, canonical: str, og: str, body: str, ld: str = ""
 {body}
 </main>
 <footer class="site"><div class="wrap">
-  <p style="margin:0">Webmasters Garden · Sri Lanka · <a href="mailto:{EMAIL}">{EMAIL}</a> · <a href="{PHONE_HREF}">{PHONE}</a></p>
+  <p style="margin:0">Webmasters Garden · Sri Lanka · <a href="{WA}">WhatsApp</a> · <a href="{PHONE_HREF}">{PHONE}</a></p>
   <p style="margin:0"><a href="/blog/">Journal</a> · <a href="/">Studio</a></p>
 </div></footer>
 </body>
@@ -246,7 +245,7 @@ def cta_block() -> str:
   <div class="btns">
     <a class="btn primary" href="{WA}?text=Hi%20Webmasters%20Garden%2C%20I%20read%20your%20journal%20and%20I%27d%20like%20a%20quote.">WhatsApp us</a>
     <a class="btn ghost" href="{PHONE_HREF}">{PHONE}</a>
-    <a class="btn ghost" href="mailto:{EMAIL}?subject=Project%20quote">Email a brief</a>
+    <a class="btn ghost" href="/#promo">How the 60% works</a>
   </div>
 </aside>"""
 

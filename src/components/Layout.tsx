@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { cn } from "../utils/cn";
-import { EMAIL, EMAIL_HREF, PHONE, PHONE_HREF } from "../data";
+import { PHONE, PHONE_HREF, WHATSAPP_HREF } from "../data";
 import { Arrow, Logo, Phone, goHome } from "./ui";
 
 const links = [
@@ -106,7 +106,9 @@ export function Footer() {
             <address className="mt-4 space-y-1 text-sm not-italic text-paper/55">
               <p>Webmasters Garden · Sri Lanka</p>
               <p>
-                <a href={EMAIL_HREF} className="transition hover:text-marigold">{EMAIL}</a>
+                <a href={WHATSAPP_HREF} target="_blank" rel="noreferrer" className="transition hover:text-marigold">
+                  Message us on WhatsApp
+                </a>
               </p>
             </address>
           </div>
