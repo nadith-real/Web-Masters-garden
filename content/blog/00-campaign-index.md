@@ -20,6 +20,12 @@ Nine storytelling blogs, one for each ad creative in the Meta campaign. Every po
 | 8 | `post-08-webmasters-brand-offer.png` | "60% OFF · Web Development Services" / GET A FREE QUOTE → | `08-webmasters-brand-offer.md` | `/blog/brand-starts-as-a-seed` | premium web design |
 | 9 | `post-09-webmasters-painpoint.png` | "Is your website scaring customers away?" / FIX IT NOW → | `09-webmasters-painpoint.md` | `/blog/website-scaring-customers` | website redesign |
 
+**Pages are real, static documents.** `npm run build:blog` renders each post from this folder into
+`public/blog/<slug>/index.html` (trailing-slash canonical, BlogPosting + FAQPage JSON-LD, per-post
+OG image). Vite copies `public/` into `dist/`, so the URLs the ads point at resolve without a
+client-side router. Do not hand-edit the generated HTML in `public/blog/` — edit the markdown here
+and rebuild.
+
 **Ad → URL mapping is now built into each file.** Every post's frontmatter carries `destination_url` and `canonical`, so the Meta ad's destination, the page's own `<link rel="canonical">`, and the schema all point at the same URL. Read the value straight from frontmatter when you set up each ad — no copy-paste archaeology.
 
 Point each ad at **its own slug**, never the homepage. A visitor who clicked "See what changed" and lands on a generic homepage feels the story break, and bounces.
@@ -172,7 +178,7 @@ Pair each with a `BlogPosting` block:
   "dateModified": "2026-12-10",
   "author": { "@type": "Organization", "name": "Webmasters Garden" },
   "publisher": { "@type": "Organization", "name": "Webmasters Garden" },
-  "mainEntityOfPage": "https://webmasters.garden/blog/hotel-booking-path-fix"
+  "mainEntityOfPage": "https://webmasters.garden/blog/hotel-booking-path-fix/"
 }
 ```
 

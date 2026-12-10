@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { cn } from "../utils/cn";
-import { PHONE, PHONE_HREF } from "../data";
+import { EMAIL, EMAIL_HREF, PHONE, PHONE_HREF } from "../data";
 import { Arrow, Logo, Phone, goHome } from "./ui";
 
 const links = [
@@ -101,8 +101,14 @@ export function Footer() {
             <Logo dark />
             <p className="mt-5 max-w-sm text-sm leading-relaxed text-paper/60">
               A design & development studio cultivating high-performance websites, web apps and online
-              stores — working remotely, worldwide.
+              stores. Based in Sri Lanka, working remotely worldwide.
             </p>
+            <address className="mt-4 space-y-1 text-sm not-italic text-paper/55">
+              <p>Webmasters Garden · Sri Lanka</p>
+              <p>
+                <a href={EMAIL_HREF} className="transition hover:text-marigold">{EMAIL}</a>
+              </p>
+            </address>
           </div>
           <div>
             <p className="mb-4 text-xs uppercase tracking-[0.2em] text-marigold">Explore</p>
@@ -121,7 +127,10 @@ export function Footer() {
             <a href={PHONE_HREF} className="inline-flex items-center gap-2 text-lg font-display text-paper hover:text-marigold">
               <Phone className="h-4 w-4" /> {PHONE}
             </a>
-            <p className="mt-2 text-sm text-paper/60">Available 24/7 · Remote worldwide</p>
+            <p className="mt-2 text-sm text-paper/60">Replies within one business day</p>
+            <a href="/blog/" className="mt-3 inline-block text-sm text-paper/70 underline decoration-paper/25 underline-offset-4 transition hover:text-marigold">
+              Read the journal →
+            </a>
           </div>
         </div>
 
@@ -157,7 +166,7 @@ export function CookieNotice() {
   return (
     <div className="animate-fade-up fixed bottom-4 left-4 right-4 z-50 mx-auto max-w-md rounded-2xl bg-forest p-4 text-paper shadow-2xl ring-1 ring-paper/10 sm:left-auto sm:right-6 sm:mx-0">
       <p className="text-sm leading-relaxed text-paper/80">
-        We use essential cookies to keep the garden tidy. See our{" "}
+        We use analytics cookies (Google Tag Manager) to see what is working, plus essential cookies to keep the garden tidy. See our{" "}
         <a href="#/privacy" className="text-marigold underline underline-offset-2">privacy policy</a>.
       </p>
       <button onClick={close} className="mt-3 rounded-full bg-marigold px-4 py-1.5 text-sm font-medium text-forest hover:bg-paper">

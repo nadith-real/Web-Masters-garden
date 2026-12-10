@@ -1,6 +1,7 @@
 ---
 title: "Dead Tuesdays: The One Switch That Fixed a Pub's Quietest Night"
-slug: "/blog/pub-dead-tuesdays"
+seo_title: "Dead Tuesdays: The One Switch That Fixed a Pub's Quietest Night"
+slug: "/blog/pub-dead-tuesdays/"
 meta_description: "Every venue has a night it dreads. Here is the events-page switch that turned a dead Tuesday into the night staff talk about, and how to build it for your pub."
 primary_keyword: "pub events page"
 secondary_keywords:
@@ -18,9 +19,9 @@ author: "Webmasters Garden"
 published: "2026-12-10"
 updated: "2026-12-10"
 promo_ends: "2026-12-31"
-canonical: "https://webmasters.garden/blog/pub-dead-tuesdays"
-destination_url: "https://webmasters.garden/blog/pub-dead-tuesdays"
-og_image: "https://webmasters.garden/ads/post-05-pub-tuesdays.png"
+canonical: "https://webmasters.garden/blog/pub-dead-tuesdays/"
+destination_url: "https://webmasters.garden/blog/pub-dead-tuesdays/"
+og_image: "https://webmasters.garden/ads/post-05-pub-tuesdays.jpg"
 ---
 
 # Dead Tuesdays: The One Switch That Fixed a Pub's Quietest Night
@@ -130,4 +131,4 @@ It removes the most common reason people stay home: not knowing whether somethin
 
 *Story note: this series describes scenarios assembled from patterns we see in hospitality websites — not a named client case study. When we publish a real one, it will carry the client's name and their own numbers.*
 
-*Keep reading: [Filling the weekday slump](/blog/cafe-weekday-slump) · [How a pub gets people talking](/blog/pub-get-people-talking)*
+*Keep reading: [Filling the weekday slump](/blog/cafe-weekday-slump/) · [How a pub gets people talking](/blog/pub-get-people-talking/)*

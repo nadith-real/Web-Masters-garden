@@ -49,6 +49,20 @@ export default function Case({ slug }: { slug: string }) {
             {p.overview}
           </p>
         </div>
+        <div className="animate-fade-up mt-8 rounded-2xl bg-cream px-5 py-4 ring-1 ring-forest/10" style={{ animationDelay: "320ms" }}>
+          {p.concept ? (
+            <p className="text-sm leading-relaxed text-ink/70">
+              <span className="font-medium text-forest">Self-initiated build.</span> This was designed
+              and engineered in-house to explore a brief — not a paid client engagement. No client
+              names, figures or outcomes are claimed for it.
+            </p>
+          ) : (
+            <p className="text-sm leading-relaxed text-ink/70">
+              <span className="font-medium text-forest">Client build</span> — published with the
+              client's permission.
+            </p>
+          )}
+        </div>
       </header>
 
       <div className="mx-auto max-w-6xl px-6">
@@ -77,7 +91,7 @@ export default function Case({ slug }: { slug: string }) {
         </Reveal>
         <Reveal delay={120}>
           <div className="h-full rounded-3xl bg-forest p-8 text-paper sm:p-10">
-            <Eyebrow light>The harvest</Eyebrow>
+            <Eyebrow light>The build</Eyebrow>
             <h2 className="font-display text-3xl font-medium sm:text-4xl">What we built</h2>
             <ul className="mt-6 space-y-4">
               {p.built.map((b) => (
@@ -96,11 +110,9 @@ export default function Case({ slug }: { slug: string }) {
       {/* results */}
       <section className="mx-auto max-w-4xl px-6 pb-20 text-center">
         <Reveal>
-          <Eyebrow>Results</Eyebrow>
+          <Eyebrow>{p.concept ? "What it's built to do" : "Results"}</Eyebrow>
           <p className="font-display text-3xl font-light leading-snug text-forest sm:text-4xl">
-            <span className="text-clay">“</span>
             {p.results}
-            <span className="text-clay">”</span>
           </p>
         </Reveal>
       </section>

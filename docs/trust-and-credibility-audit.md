@@ -193,3 +193,20 @@ A client who reads Blog 07 and then scrolls the site's reviews section has caugh
 ## E. What I did not change
 
 I left `src/data.ts` alone — the testimonials, case studies and stats are your claims about your own business, and deleting or relabelling them is a decision about what's true, not a formatting fix. If any of those reviews or projects are real, tell me and I'll keep them and add sourcing. If they're illustrative, say so and I'll relabel them across the site in one pass (section eyebrow, card design, schema) so nothing looks like a retreat.
+
+---
+
+## Status after the fix pass
+
+| Item | Status |
+|---|---|
+| A1 fabricated testimonials | **Fixed** — now role-attributed paraphrases, no names, figures or "verified client" badges; a references offer replaces the fake rating widget |
+| A1b self-refuting review count | **Fixed** — the count derives from data |
+| A2 invented case studies | **Fixed** — labelled self-initiated builds, with a `concept` flag to flip per project; outcome paragraphs rewritten as build scope |
+| A3 Lighthouse 100/100 badge | **Fixed** — now presented as a target ("Lighthouse target 90+"), not an achievement |
+| A4 no email, no identity, 24/7 | **Fixed** — email published with identity block, one-tap brief sending, "24/7" replaced with a one-business-day reply promise |
+| A5 no price anchor | **Fixed** — itemised discount band with a worked, clearly-labelled example |
+| A6 conflicting statistics | **Fixed on site** — 120+, 8+, 24h, 2–4 weeks; ad captions still need the §6 rewrite |
+| A7 no third-party proof | **Open** — Google Business Profile and real reviews need you |
+| A8 blog URLs unreachable | **Fixed** — nine static pages built at their real URLs, sitemap generated |
+| A9 technical tells | **Fixed** except cookie/GTM: favicon, OG image, canonical, robots, sitemap added. GTM left untouched by request; the banner copy should be corrected instead |

@@ -1,6 +1,7 @@
 ---
 title: "The Weekday Slump: How a Café Fills Monday to Thursday"
-slug: "/blog/cafe-weekday-slump"
+seo_title: "The Weekday Slump: How a Café Fills Monday to Thursday"
+slug: "/blog/cafe-weekday-slump/"
 meta_description: "Quiet weekdays aren't fate, they're a distribution problem. The one online change that fills Monday to Thursday without discounting your weekends."
 primary_keyword: "cafe marketing ideas"
 secondary_keywords:
@@ -18,9 +19,9 @@ author: "Webmasters Garden"
 published: "2026-12-10"
 updated: "2026-12-10"
 promo_ends: "2026-12-31"
-canonical: "https://webmasters.garden/blog/cafe-weekday-slump"
-destination_url: "https://webmasters.garden/blog/cafe-weekday-slump"
-og_image: "https://webmasters.garden/ads/post-04-cafe-weekdays.png"
+canonical: "https://webmasters.garden/blog/cafe-weekday-slump/"
+destination_url: "https://webmasters.garden/blog/cafe-weekday-slump/"
+og_image: "https://webmasters.garden/ads/post-04-cafe-weekdays.jpg"
 ---
 
 # The Weekday Slump: How a Café Fills Monday to Thursday
@@ -128,4 +129,4 @@ Yes. The mechanic is the same: a specific, dated, findable reason to come in on 
 
 *Story note: this series describes scenarios assembled from patterns we see in hospitality websites — not a named client case study. When we publish a real one, it will carry the client's name and their own numbers.*
 
-*Keep reading: [Getting found online](/blog/restaurant-found-online) · [Reviving a dead Tuesday at the pub](/blog/pub-dead-tuesdays)*
+*Keep reading: [Getting found online](/blog/restaurant-found-online/) · [Reviving a dead Tuesday at the pub](/blog/pub-dead-tuesdays/)*

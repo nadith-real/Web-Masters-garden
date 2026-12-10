@@ -1,6 +1,7 @@
 ---
 title: "How a Pub Gets Everyone Talking Again (It's a System)"
-slug: "/blog/pub-get-people-talking"
+seo_title: "How a Pub Gets Everyone Talking Again (It's a System)"
+slug: "/blog/pub-get-people-talking/"
 meta_description: "Buzz isn't luck. The five-part system behind a pub that locals started talking about within a week — shareable moments, review loops, and a website that keeps the conversation going."
 primary_keyword: "pub social media marketing"
 secondary_keywords:
@@ -18,9 +19,9 @@ author: "Webmasters Garden"
 published: "2026-12-10"
 updated: "2026-12-10"
 promo_ends: "2026-12-31"
-canonical: "https://webmasters.garden/blog/pub-get-people-talking"
-destination_url: "https://webmasters.garden/blog/pub-get-people-talking"
-og_image: "https://webmasters.garden/ads/post-06-pub-buzz.png"
+canonical: "https://webmasters.garden/blog/pub-get-people-talking/"
+destination_url: "https://webmasters.garden/blog/pub-get-people-talking/"
+og_image: "https://webmasters.garden/ads/post-06-pub-buzz.jpg"
 ---
 
 # How a Pub Gets Everyone Talking Again (It's a System)
@@ -138,4 +139,4 @@ The loop is cheap. A named night, a current page, and a review habit cost more a
 
 *Story note: this series describes scenarios assembled from patterns we see in hospitality websites — not a named client case study. When we publish a real one, it will carry the client's name and their own numbers.*
 
-*Keep reading: [Reviving a dead Tuesday](/blog/pub-dead-tuesdays) · [Restaurants that get found](/blog/restaurant-found-online)*
+*Keep reading: [Reviving a dead Tuesday](/blog/pub-dead-tuesdays/) · [Restaurants that get found](/blog/restaurant-found-online/)*

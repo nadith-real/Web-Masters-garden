@@ -1,6 +1,7 @@
 ---
 title: "Guests Find You, Then Leave: Hunting the Silent Booking Leak"
-slug: "/blog/booking-journey-leak"
+seo_title: "Guests Find You, Then Leave: Hunting the Silent Booking Leak"
+slug: "/blog/booking-journey-leak/"
 meta_description: "Traffic without bookings is a whisper, not a conversation. A step-by-step hunt for the leak in your hotel booking journey, and the seven places it usually hides."
 primary_keyword: "hotel booking conversion"
 secondary_keywords:
@@ -18,9 +19,9 @@ author: "Webmasters Garden"
 published: "2026-12-10"
 updated: "2026-12-10"
 promo_ends: "2026-12-31"
-canonical: "https://webmasters.garden/blog/booking-journey-leak"
-destination_url: "https://webmasters.garden/blog/booking-journey-leak"
-og_image: "https://webmasters.garden/ads/post-02-hotel-leak.png"
+canonical: "https://webmasters.garden/blog/booking-journey-leak/"
+destination_url: "https://webmasters.garden/blog/booking-journey-leak/"
+og_image: "https://webmasters.garden/ads/post-02-hotel-leak.jpg"
 ---
 
 # Guests Find You, Then Leave: Hunting the Silent Booking Leak
@@ -143,4 +144,4 @@ No one can promise occupancy. What fixing the leak does is stop wasting the visi
 
 *Story note: this series describes scenarios assembled from patterns we see in hospitality websites — not a named client case study. When we publish a real one, it will carry the client's name and their own numbers.*
 
-*Keep reading: [What that hotel actually changed](/blog/hotel-booking-path-fix) · [The weekday slump, solved](/blog/cafe-weekday-slump)*
+*Keep reading: [What that hotel actually changed](/blog/hotel-booking-path-fix/) · [The weekday slump, solved](/blog/cafe-weekday-slump/)*

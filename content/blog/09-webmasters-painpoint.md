@@ -1,6 +1,7 @@
 ---
 title: "Is Your Website Scaring Customers Away? A First-Impression Audit"
-slug: "/blog/website-scaring-customers"
+seo_title: "Is Your Website Scaring Customers Away? A First-Impression Audit"
+slug: "/blog/website-scaring-customers/"
 meta_description: "Your website is the first impression, whether you designed it or not. Seven things that quietly scare customers off, and how to fix them for 60% less right now."
 primary_keyword: "website redesign"
 secondary_keywords:
@@ -18,9 +19,9 @@ author: "Webmasters Garden"
 published: "2026-12-10"
 updated: "2026-12-10"
 promo_ends: "2026-12-31"
-canonical: "https://webmasters.garden/blog/website-scaring-customers"
-destination_url: "https://webmasters.garden/blog/website-scaring-customers"
-og_image: "https://webmasters.garden/ads/post-09-webmasters-painpoint.png"
+canonical: "https://webmasters.garden/blog/website-scaring-customers/"
+destination_url: "https://webmasters.garden/blog/website-scaring-customers/"
+og_image: "https://webmasters.garden/ads/post-09-webmasters-painpoint.jpg"
 ---
 
 # Is Your Website Scaring Customers Away?
@@ -152,4 +153,4 @@ Yes. It applies to web development services booked during the promo window, with
 
 *Offer note: the 60% discount is a genuine current promotion on web development services. This page states the end date: 31 December 2026. Keep it accurate, and retire the offer language when the date passes.*
 
-*Keep reading: [Pro websites for 60% less](/blog/pro-websites-60-percent-less) · [Why your hotel's booking journey leaks](/blog/booking-journey-leak)*
+*Keep reading: [Pro websites for 60% less](/blog/pro-websites-60-percent-less/) · [Why your hotel's booking journey leaks](/blog/booking-journey-leak/)*

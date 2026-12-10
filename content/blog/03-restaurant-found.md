@@ -1,6 +1,7 @@
 ---
 title: "Invisible Online, Full on Fridays: How a Restaurant Gets Found"
-slug: "/blog/restaurant-found-online"
+seo_title: "Invisible Online, Full on Fridays: How a Restaurant Gets Found"
+slug: "/blog/restaurant-found-online/"
 meta_description: "You can't taste a restaurant you can't find. The exact places a family restaurant goes missing online, and the four fixes that make people find you at the moment they're hungry."
 primary_keyword: "restaurant SEO"
 secondary_keywords:
@@ -18,9 +19,9 @@ author: "Webmasters Garden"
 published: "2026-12-10"
 updated: "2026-12-10"
 promo_ends: "2026-12-31"
-canonical: "https://webmasters.garden/blog/restaurant-found-online"
-destination_url: "https://webmasters.garden/blog/restaurant-found-online"
-og_image: "https://webmasters.garden/ads/post-03-restaurant-found.png"
+canonical: "https://webmasters.garden/blog/restaurant-found-online/"
+destination_url: "https://webmasters.garden/blog/restaurant-found-online/"
+og_image: "https://webmasters.garden/ads/post-03-restaurant-found.jpg"
 ---
 
 # Invisible Online, Full on Fridays: How a Restaurant Gets Found
@@ -131,4 +132,4 @@ Often yes. Many restaurants need a rebuilt menu page, a fixed booking path, and 
 
 *Story note: this series describes scenarios assembled from patterns we see in hospitality websites — not a named client case study. When we publish a real one, it will carry the client's name and their own numbers.*
 
-*Keep reading: [Why your site loses bookings](/blog/booking-journey-leak) · [Filling the quiet weekdays](/blog/cafe-weekday-slump)*
+*Keep reading: [Why your site loses bookings](/blog/booking-journey-leak/) · [Filling the quiet weekdays](/blog/cafe-weekday-slump/)*

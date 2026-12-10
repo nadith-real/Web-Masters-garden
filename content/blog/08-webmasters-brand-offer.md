@@ -1,6 +1,7 @@
 ---
 title: "Every Great Brand Starts as a Seed — 60% Off to Plant Yours"
-slug: "/blog/brand-starts-as-a-seed"
+seo_title: "Every Great Brand Starts as a Seed — 60% Off to Plant Yours"
+slug: "/blog/brand-starts-as-a-seed/"
 meta_description: "An idea is a seed, not a brand. The four seasons of growing a digital garden — seed, sprout, bloom, harvest — and how to plant yours for 60% less during our limited-time offer."
 primary_keyword: "premium web design"
 secondary_keywords:
@@ -18,9 +19,9 @@ author: "Webmasters Garden"
 published: "2026-12-10"
 updated: "2026-12-10"
 promo_ends: "2026-12-31"
-canonical: "https://webmasters.garden/blog/brand-starts-as-a-seed"
-destination_url: "https://webmasters.garden/blog/brand-starts-as-a-seed"
-og_image: "https://webmasters.garden/ads/post-08-webmasters-brand-offer.png"
+canonical: "https://webmasters.garden/blog/brand-starts-as-a-seed/"
+destination_url: "https://webmasters.garden/blog/brand-starts-as-a-seed/"
+og_image: "https://webmasters.garden/ads/post-08-webmasters-brand-offer.jpg"
 ---
 
 # Every Great Brand Starts as a Seed
@@ -131,4 +132,4 @@ You own everything. Optional care plans cover updates, security, hosting coordin
 
 *Offer note: the 60% discount is a genuine current promotion on web development services, subject to agreed scope and terms. This page states the end date: 31 December 2026. Keep it accurate, and retire the offer language when the date passes.*
 
-*Keep reading: [Pro websites for 60% less](/blog/pro-websites-60-percent-less) · [Is your website scaring customers away?](/blog/website-scaring-customers)*
+*Keep reading: [Pro websites for 60% less](/blog/pro-websites-60-percent-less/) · [Is your website scaring customers away?](/blog/website-scaring-customers/)*

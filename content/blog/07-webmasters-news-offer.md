@@ -1,6 +1,7 @@
 ---
 title: "Pro Websites for 60% Less: The Businesses Building Quietly"
-slug: "/blog/pro-websites-60-percent-less"
+seo_title: "Pro Websites for 60% Less: The Businesses Building Quietly"
+slug: "/blog/pro-websites-60-percent-less/"
 meta_description: "While some businesses postpone their website, others are quietly building theirs — for 60% less. What a professional site actually does, and how the limited-time offer works."
 primary_keyword: "affordable professional website"
 secondary_keywords:
@@ -18,9 +19,9 @@ author: "Webmasters Garden"
 published: "2026-12-10"
 updated: "2026-12-10"
 promo_ends: "2026-12-31"
-canonical: "https://webmasters.garden/blog/pro-websites-60-percent-less"
-destination_url: "https://webmasters.garden/blog/pro-websites-60-percent-less"
-og_image: "https://webmasters.garden/ads/post-07-webmasters-news-offer.png"
+canonical: "https://webmasters.garden/blog/pro-websites-60-percent-less/"
+destination_url: "https://webmasters.garden/blog/pro-websites-60-percent-less/"
+og_image: "https://webmasters.garden/ads/post-07-webmasters-news-offer.jpg"
 ---
 
 # Pro Websites for 60% Less: The Businesses Building Quietly
@@ -142,4 +143,4 @@ Yes. The quote is free and there's no obligation attached to it.
 
 *Offer note: the 60% discount is a genuine current promotion. Discounts apply to web development services booked within the promo window; the promo ends 31 December 2026. Keep this date accurate, and remove the offer language when it passes.*
 
-*Keep reading: [Is your website scaring customers away?](/blog/website-scaring-customers) · [Every great brand starts as a seed](/blog/brand-starts-as-a-seed)*
+*Keep reading: [Is your website scaring customers away?](/blog/website-scaring-customers/) · [Every great brand starts as a seed](/blog/brand-starts-as-a-seed/)*

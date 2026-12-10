@@ -1,8 +1,12 @@
 import { useState } from "react";
 import { cn } from "../utils/cn";
 import {
+  EMAIL,
+  EMAIL_HREF,
   PHONE,
   PHONE_HREF,
+  PROMO_ENDS,
+  WHATSAPP_HREF,
   process,
   projects,
   services,
@@ -18,6 +22,7 @@ import {
   HeroPlant,
   Leaf,
   Phone,
+  WhatsApp,
   Reveal,
   ServiceGlyph,
   goHome,
@@ -79,8 +84,8 @@ function Hero() {
           <div className="absolute inset-6 rounded-[40%_60%_55%_45%/50%_40%_60%_50%] bg-mint" />
           <HeroPlant className="relative mx-auto h-auto w-full max-w-[400px]" />
           <div className="animate-floaty absolute -left-2 bottom-16 hidden rounded-2xl bg-cream px-4 py-3 shadow-xl ring-1 ring-forest/10 sm:block">
-            <p className="text-[10px] uppercase tracking-widest text-forest/50">Lighthouse</p>
-            <p className="font-display text-2xl font-semibold text-moss">100<span className="text-sm text-forest/40"> / 100</span></p>
+            <p className="text-[10px] uppercase tracking-widest text-forest/50">Lighthouse target</p>
+            <p className="font-display text-2xl font-semibold text-moss">90+<span className="text-sm text-forest/40"> / 100</span></p>
           </div>
         </div>
       </div>
@@ -96,6 +101,57 @@ function Hero() {
               <p className="mt-1 text-sm text-ink/60">{s.label}</p>
             </div>
           ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+
+/* ================= PROMO BAND ================= */
+function Promo() {
+  return (
+    <section className="relative overflow-hidden border-y border-forest/10 bg-forest py-14 text-paper">
+      <div className="absolute -right-24 -top-24 h-64 w-64 rounded-full bg-moss/40 blur-3xl" />
+      <div className="relative mx-auto grid max-w-6xl gap-8 px-6 md:grid-cols-[1.1fr_1fr] md:items-center">
+        <div>
+          <p className="text-xs font-medium uppercase tracking-[0.22em] text-marigold">Limited time</p>
+          <h2 className="mt-3 font-display text-3xl font-medium leading-tight sm:text-4xl">
+            60% off web development — <em className="font-light italic text-marigold">how it actually works</em>
+          </h2>
+          <p className="mt-4 max-w-md text-paper/70">
+            Every project starts with a standard build fee, quoted before any work begins. During the
+            promo, 60% of that fee is deducted — both numbers appear side by side on your quote.
+            Free quote, no obligation.
+          </p>
+        </div>
+        <div className="rounded-2xl bg-paper/5 p-6 ring-1 ring-paper/15">
+          <p className="text-[10px] uppercase tracking-[0.2em] text-paper/45">Illustrative example</p>
+          <dl className="mt-3 space-y-2 text-sm">
+            <div className="flex items-baseline justify-between gap-4">
+              <dt className="text-paper/60">Standard build fee</dt>
+              <dd className="font-display text-lg text-paper/70 line-through decoration-clay/70">LKR 250,000</dd>
+            </div>
+            <div className="flex items-baseline justify-between gap-4">
+              <dt className="text-paper/60">Promo discount (60%)</dt>
+              <dd className="font-display text-lg text-marigold">− LKR 150,000</dd>
+            </div>
+            <div className="flex items-baseline justify-between gap-4 border-t border-paper/15 pt-2">
+              <dt className="font-medium">You pay</dt>
+              <dd className="font-display text-2xl font-semibold text-paper">LKR 100,000</dd>
+            </div>
+          </dl>
+          <p className="mt-4 text-xs leading-relaxed text-paper/50">
+            Your own fee depends on scope. Promo ends {PROMO_ENDS}; terms apply.
+          </p>
+          <a
+            href={WHATSAPP_HREF}
+            target="_blank"
+            rel="noreferrer"
+            className="mt-5 inline-flex w-full items-center justify-center gap-2 rounded-full bg-marigold px-5 py-3 font-medium text-forest transition hover:bg-paper"
+          >
+            <WhatsApp className="h-4 w-4" /> Get a free quote
+          </a>
         </div>
       </div>
     </section>
@@ -313,7 +369,8 @@ function Work() {
             </h2>
           </div>
           <p className="max-w-sm text-lg text-ink/65">
-            A glimpse into some of the digital experiences we've carefully cultivated.
+            Self-initiated builds, designed and engineered end to end. Client work is published
+            only with permission.
           </p>
         </Reveal>
 
@@ -326,7 +383,14 @@ function Work() {
               >
                 <ProjectArt slug={p.slug} tone={p.tone} className="h-72 sm:h-80" />
                 <div className="p-7">
-                  <p className="text-xs font-medium uppercase tracking-[0.18em] text-moss">{p.category}</p>
+                  <div className="flex flex-wrap items-center gap-2">
+                    <p className="text-xs font-medium uppercase tracking-[0.18em] text-moss">{p.category}</p>
+                    {p.concept && (
+                      <span className="rounded-full bg-paper px-2.5 py-0.5 text-[10px] uppercase tracking-[0.14em] text-ink/50 ring-1 ring-forest/15">
+                        Self-initiated
+                      </span>
+                    )}
+                  </div>
                   <div className="mt-2 flex items-start justify-between gap-4">
                     <div>
                       <h3 className="font-display text-3xl font-medium text-forest">{p.name}</h3>
@@ -458,15 +522,21 @@ function Contact() {
           <ul className="mt-10 space-y-3 text-paper/70">
             <li className="flex items-center gap-3">
               <span className="flex h-9 w-9 items-center justify-center rounded-full bg-paper/10">
+                <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth={1.7} strokeLinecap="round" strokeLinejoin="round"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3 7 9 6 9-6" /></svg>
+              </span>
+              <a href={EMAIL_HREF} className="underline decoration-paper/25 underline-offset-4 hover:text-marigold">{EMAIL}</a>
+            </li>
+            <li className="flex items-center gap-3">
+              <span className="flex h-9 w-9 items-center justify-center rounded-full bg-paper/10">
                 <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth={1.7} strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" /></svg>
               </span>
-              Working remotely worldwide
+              Sri Lanka · working remotely worldwide
             </li>
             <li className="flex items-center gap-3">
               <span className="flex h-9 w-9 items-center justify-center rounded-full bg-paper/10">
                 <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth={1.7} strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg>
               </span>
-              Available 24/7
+              Replies within one business day
             </li>
           </ul>
         </Reveal>
@@ -527,16 +597,24 @@ function Contact() {
 
             <div className="mt-5 flex flex-wrap gap-3">
               <a
-                href={PHONE_HREF}
+                href={`${WHATSAPP_HREF}?text=${encodeURIComponent(brief)}`}
+                target="_blank"
+                rel="noreferrer"
                 className="inline-flex flex-1 items-center justify-center gap-2 rounded-full bg-forest px-6 py-3.5 font-medium text-paper transition hover:bg-moss"
               >
-                <Phone className="h-4 w-4" /> Call to discuss
+                <WhatsApp className="h-4 w-4" /> Send this brief
+              </a>
+              <a
+                href={PHONE_HREF}
+                className="inline-flex items-center justify-center gap-2 rounded-full px-5 py-3.5 font-medium text-forest ring-1 ring-forest/25 transition hover:bg-forest/5"
+              >
+                <Phone className="h-4 w-4" /> Call
               </a>
               <button
                 onClick={copy}
-                className="rounded-full px-6 py-3.5 font-medium text-forest ring-1 ring-forest/25 transition hover:bg-forest/5"
+                className="rounded-full px-5 py-3.5 text-sm font-medium text-forest/70 underline decoration-forest/20 underline-offset-4 transition hover:text-forest"
               >
-                {copied ? "Copied ✓" : "Copy brief"}
+                {copied ? "Copied ✓" : "Copy instead"}
               </button>
             </div>
           </div>
@@ -550,6 +628,7 @@ export default function Home() {
   return (
     <>
       <Hero />
+      <Promo />
       <Marquee />
       <Services />
       <Process />

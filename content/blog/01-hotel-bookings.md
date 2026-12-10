@@ -1,6 +1,7 @@
 ---
 title: "Empty Hotel Rooms? The Real Fix Is Your Booking Path"
-slug: "/blog/hotel-booking-path-fix"
+seo_title: "Empty Hotel Rooms? The Real Fix Is Your Booking Path"
+slug: "/blog/hotel-booking-path-fix/"
 meta_description: "The ad promised one quiet change that turned empty rooms into full weekends. Here is what that change actually was, and the 25-minute audit you can run tonight."
 primary_keyword: "hotel booking website"
 secondary_keywords:
@@ -18,9 +19,9 @@ author: "Webmasters Garden"
 published: "2026-12-10"
 updated: "2026-12-10"
 promo_ends: "2026-12-31"
-canonical: "https://webmasters.garden/blog/hotel-booking-path-fix"
-destination_url: "https://webmasters.garden/blog/hotel-booking-path-fix"
-og_image: "https://webmasters.garden/ads/post-01-hotel-bookings.png"
+canonical: "https://webmasters.garden/blog/hotel-booking-path-fix/"
+destination_url: "https://webmasters.garden/blog/hotel-booking-path-fix/"
+og_image: "https://webmasters.garden/ads/post-01-hotel-bookings.jpg"
 ---
 
 # Empty Rooms, Full Weekends: What That One Quiet Change Actually Was
@@ -141,4 +142,4 @@ No, and any agency that guarantees occupancy is selling you something they don't
 
 *Story note: this series describes scenarios assembled from patterns we see in hospitality websites — not a named client case study. When we publish a real one, it will carry the client's name and their own numbers.*
 
-*Keep reading: [Why guests find you and still don't book](/blog/booking-journey-leak) · [How a family restaurant got found online](/blog/restaurant-found-online)*
+*Keep reading: [Why guests find you and still don't book](/blog/booking-journey-leak/) · [How a family restaurant got found online](/blog/restaurant-found-online/)*

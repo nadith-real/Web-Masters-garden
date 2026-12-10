@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Sitemap is published with the blog build:
-# Sitemap: https://webmasters.garden/sitemap.xml
+Sitemap: https://webmasters.garden/sitemap.xml
