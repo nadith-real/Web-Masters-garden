@@ -11,8 +11,12 @@ const __dirname = path.dirname(__filename);
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react(), tailwindcss(), viteSingleFile()],
+  // dev/preview only: allow proxied preview hosts (no effect on the build)
   server: {
-    allowedHosts: [".monkeycode-ai.live"],
+    allowedHosts: true,
+  },
+  preview: {
+    allowedHosts: true,
   },
   resolve: {
     alias: {

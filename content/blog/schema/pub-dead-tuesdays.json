@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Do I need a new website just for an events page?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. If your current site can host a page with dated entries and a form, we can build it there. A rebuild makes sense when updating the page is hard enough that nobody does it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How often should the events page be updated?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Weekly at minimum, ideally the same day each week. Consistency matters more than volume — a page with four upcoming dates beats one with twelve stale ones."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I list recurring weekly events?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, and you should. A named weekly night with a fixed time is the single strongest signal that your venue has a rhythm worth planning around."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is structured data worth the effort?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For venues, yes. It's what allows your events to be read and surfaced by search and map products. It's set up once and then maintained automatically as you add dates."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will this fill a Tuesday?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It removes the most common reason people stay home: not knowing whether something is on. Whether they come back depends on the night itself."
+      }
+    }
+  ]
+}

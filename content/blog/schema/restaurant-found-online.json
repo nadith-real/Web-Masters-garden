@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How long until I show up in local search?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Map listing fixes can surface within days. A new menu page or website typically takes a few weeks to be picked up and ranked. Reviews compound over months."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need a website if I already have a Facebook page?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A Facebook page is a rented shopfront. It's useful for updates, but you don't control the layout, the menu experience, or how it appears in search. A simple, fast website is the part you own."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the menu PDF really that bad?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, on mobile. It's slow to load, hard to read, impossible to search, and invisible to search engines. A text menu page fixes all four at once."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I pay for ads to get discovered?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Only after you're findable organically. Ads amplify a working path. On a broken one, they just buy you expensive visitors who leave."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can you work with our existing site?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Often yes. Many restaurants need a rebuilt menu page, a fixed booking path, and a cleaned-up map listing, not a full replatform."
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is the 60% discount applied to the whole project?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It applies to web development services booked within the promo window. Your quote will show the full scope with the discount applied, so you can see exactly what you're paying for."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does a website take?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A focused marketing site typically runs two to four weeks. E-commerce, booking systems, and web apps take longer, and the timeline is agreed in writing before we start."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need to have content ready?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It helps, but it isn't a blocker. We can work from a conversation, existing material, or a sitemap we draft together."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if I already have a website?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Many of our projects are rebuilds. We audit what's working, keep what earns its place, and rebuild the rest."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are there ongoing costs?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hosting, domain, and any third-party services are billed at cost or in your own accounts. You own everything. Optional care plans cover updates, security, and changes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I get the quote without committing?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The quote is free and there's no obligation attached to it."
+      }
+    }
+  ]
+}

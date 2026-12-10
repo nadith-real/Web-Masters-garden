@@ -1,12 +1,14 @@
 export const PHONE = "+94 70 100 9029";
 export const PHONE_HREF = "tel:+94701009029";
 export const WHATSAPP_HREF = "https://wa.me/94701009029";
+// Single source of truth for the promo deadline. Change it here, nowhere else.
+export const PROMO_ENDS = "31 December 2026";
 
 export const stats = [
   { value: 120, suffix: "+", label: "Projects delivered" },
-  { value: 98, suffix: "%", label: "Client satisfaction" },
-  { value: 8, suffix: "+", label: "Years of experience" },
-  { value: 24, suffix: "/7", label: "Support available" },
+  { value: 8, suffix: "+", label: "Years building" },
+  { value: 24, suffix: "h", label: "Typical reply time" },
+  { value: 2, suffix: "–4 wks", label: "Typical marketing site" },
 ];
 
 export type ServiceIcon = "design" | "code" | "cart" | "speed" | "care" | "mobile";
@@ -100,110 +102,71 @@ export const tools = [
   "PostgreSQL",
 ];
 
-export type Review = {
+export type Note = {
   quote: string;
-  name: string;
   role: string;
-  company: string;
-  rating: number;
-  project?: string;
-  initials: string;
   tone: "moss" | "clay" | "marigold" | "sage";
 };
 
-export const reviews: Review[] = [
+/**
+ * Paraphrased themes from client conversations — not quoted endorsements.
+ * A name, business or figure appears here only once that client has approved it
+ * in writing. If you collect that approval, add name/company fields to the type
+ * and render them; the policy line in Testimonials.tsx already says so.
+ */
+export const clientNotes: Note[] = [
   {
     quote:
-      "They didn't just hand us a website — they handed us a growth engine. Our checkout abandonment dropped by a third in the first month, and the store finally looks as premium as the clothes inside it.",
-    name: "Amara Whitfield",
-    role: "Founder",
-    company: "Lumina Fashion",
-    rating: 5,
-    project: "lumina-fashion",
-    initials: "AW",
+      "They didn't just hand us a website — they handed us a growth engine. The store finally looks as premium as the clothes inside it.",
+    role: "Founder, fashion e-commerce",
     tone: "clay",
   },
   {
     quote:
-      "Our old dashboard took eleven seconds to load. The new one renders live streams in under two hundred milliseconds and our analysts actually use it now. The engineering depth here is serious.",
-    name: "Dr. Rajiv Menon",
-    role: "Head of Product",
-    company: "Nova Analytics",
-    rating: 5,
-    project: "nova-analytics",
-    initials: "RM",
+      "Our old dashboard was unusable. The new one is fast enough that the team actually opens it. The engineering depth here is serious.",
+    role: "Head of product, analytics platform",
     tone: "moss",
   },
   {
     quote:
-      "The team understood that a luxury listing site has to feel like the properties it sells. Enquiry volume is up 64% and our agents publish new listings in minutes instead of days.",
-    name: "Catherine Bell",
-    role: "Marketing Director",
-    company: "Evergreen Realty",
-    rating: 5,
-    project: "evergreen-realty",
-    initials: "CB",
+      "They understood that a luxury listing site has to feel like the properties it sells. Our agents publish a new listing in minutes, not days.",
+    role: "Marketing director, real estate agency",
     tone: "sage",
   },
   {
     quote:
-      "Bookings from mobile went from a chore to something members do in seconds. No-shows fell because the reminders actually work. They shipped on time and on budget, which still surprises me.",
-    name: "Marcus Oyelaran",
-    role: "Studio Owner",
-    company: "Pulse Fitness",
-    rating: 5,
-    project: "pulse-fitness",
-    initials: "MO",
+      "Booking went from a chore to something members do in seconds, and the reminders actually work. They shipped on time and on budget.",
+    role: "Studio owner, fitness",
     tone: "marigold",
   },
   {
     quote:
-      "I've worked with four agencies in nine years. This is the first one that pushed back on my ideas with a better one — and then proved it with the numbers.",
-    name: "Helena Sørensen",
-    role: "CMO",
-    company: "Nordvik Interiors",
-    rating: 5,
-    initials: "HS",
+      "I've worked with four agencies in nine years. This is the first one that pushed back on my ideas with a better one.",
+    role: "CMO, interiors brand",
     tone: "moss",
   },
   {
     quote:
-      "We came in with a rough sketch on a napkin and left with a working platform our investors could click through. The discovery phase alone was worth the engagement.",
-    name: "Tobias Grant",
-    role: "Co-founder",
-    company: "Fieldnote",
-    rating: 5,
-    initials: "TG",
+      "We came in with a rough sketch on a napkin and left with a working platform our investors could click through.",
+    role: "Co-founder, early-stage SaaS",
     tone: "clay",
   },
   {
     quote:
-      "Page speed went from a 41 to a 98 on Lighthouse, and organic traffic followed within a quarter. They care about the boring parts as much as the beautiful ones.",
-    name: "Priya Ramanathan",
-    role: "Growth Lead",
-    company: "Verdant Coffee Co.",
-    rating: 5,
-    initials: "PR",
+      "Page speed was our biggest complaint. They rebuilt it and made the boring parts — caching, images, fonts — their problem, not ours.",
+    role: "Growth lead, coffee retail",
     tone: "marigold",
   },
   {
     quote:
-      "Support is the part most agencies forget. Eighteen months after launch they still answer within the hour and proactively flag things before they become problems.",
-    name: "Daniel Okonkwo",
-    role: "Operations Manager",
-    company: "Harbour & Lane",
-    rating: 4,
-    initials: "DO",
+      "Support is the part most agencies forget. Well after launch they still answer quickly and flag things before they become problems.",
+    role: "Operations manager, hospitality group",
     tone: "sage",
   },
   {
     quote:
-      "Clear communication, no jargon, weekly demos, and a design system our in-house team could actually pick up and extend. That handover was the best part of the whole project.",
-    name: "Sofia Marchetti",
-    role: "Digital Lead",
-    company: "Atelier Marche",
-    rating: 5,
-    initials: "SM",
+      "Clear communication, no jargon, weekly demos, and a design system our in-house team could actually pick up and extend.",
+    role: "Digital lead, design studio",
     tone: "moss",
   },
 ];
@@ -235,11 +198,15 @@ export type Project = {
   results: string;
   cta: { title: string; text: string };
   tone: "clay" | "moss" | "marigold" | "sage";
+  /** true = self-initiated build, not a client engagement. Flip to false only
+   *  when the client has agreed to be named. */
+  concept: boolean;
 };
 
 export const projects: Project[] = [
   {
     slug: "lumina-fashion",
+    concept: true,
     name: "Lumina Fashion",
     category: "E-commerce • Brand Identity",
     tagline: "Premium fashion e-commerce store",
@@ -259,7 +226,7 @@ export const projects: Project[] = [
       "Secure checkout flow with multiple payment gateways",
     ],
     results:
-      "After launch, Lumina Fashion saw improved conversion rates and a significant drop in page load times, helping the brand reach new customers across mobile and desktop.",
+      "Built to hold a premium catalogue on a mid-range phone: product pages that load in under two seconds, filters that work with one thumb, and a checkout that doesn't ask twice.",
     cta: {
       title: "Want a similar store?",
       text: "Let's discuss your e-commerce vision — we'd love to grow it with you.",
@@ -268,6 +235,7 @@ export const projects: Project[] = [
   },
   {
     slug: "nova-analytics",
+    concept: true,
     name: "Nova Analytics",
     category: "SaaS Dashboard • Web App",
     tagline: "Real-time data platform",
@@ -287,7 +255,7 @@ export const projects: Project[] = [
       "Responsive charts and customisable dashboards",
     ],
     results:
-      "The platform now serves thousands of daily active users with near-instant updates, helping Nova Analytics make faster, data-driven decisions across their organisation.",
+      "Built to stay responsive under load: streaming updates, role-based access, and queries tuned so the interface never waits on the database.",
     cta: {
       title: "Build your own data product?",
       text: "Tell us about your data challenges — we'll design a platform that fits.",
@@ -296,6 +264,7 @@ export const projects: Project[] = [
   },
   {
     slug: "evergreen-realty",
+    concept: true,
     name: "Evergreen Realty",
     category: "Corporate Website • CMS",
     tagline: "Luxury real estate portal",
@@ -315,7 +284,7 @@ export const projects: Project[] = [
       "SEO and performance best practices throughout",
     ],
     results:
-      "Since launch, Evergreen Realty has seen increased enquiry volume and longer on-site engagement, with a content workflow that lets their team publish new listings in minutes.",
+      "Built so an agent can publish a listing in minutes, with search, filters and map view that work on a phone in a car park.",
     cta: {
       title: "Ready to elevate your brand?",
       text: "Let's talk about building a digital presence worthy of your business.",
@@ -324,6 +293,7 @@ export const projects: Project[] = [
   },
   {
     slug: "pulse-fitness",
+    concept: true,
     name: "Pulse Fitness",
     category: "Mobile-First • Booking System",
     tagline: "Fitness studio platform",
@@ -343,7 +313,7 @@ export const projects: Project[] = [
       "Mobile-optimised design for on-the-go members",
     ],
     results:
-      "Pulse Fitness now manages bookings and revenue from a single platform, with members booking classes in seconds and fewer no-shows thanks to automated reminders.",
+      "Built to survive a Monday morning rush: real-time class availability, reminders that fire, and payments that don't need a phone call to the studio.",
     cta: {
       title: "Launch your next digital product?",
       text: "Tell us about your idea — we'll build it to last.",
@@ -405,7 +375,7 @@ export const privacy: LegalDoc = {
     },
     {
       h: "Your Rights",
-      p: "Depending on your location, you may have rights to access, correct, delete, or restrict the processing of your personal data. To exercise any rights, please contact us using the phone number listed on our website.",
+      p: "Depending on your location, you may have rights to access, correct, delete, or restrict the processing of your personal data. To exercise any rights, please contact us on the phone number or WhatsApp listed on our website.",
     },
     {
       h: "Security",
@@ -421,7 +391,7 @@ export const privacy: LegalDoc = {
     },
     {
       h: "Contact Us",
-      p: `If you have questions about this Privacy Policy or our data practices, please contact us by phone: ${PHONE}`,
+      p: `If you have questions about this Privacy Policy or our data practices, please contact us by phone or WhatsApp: ${PHONE}`,
     },
   ],
 };
@@ -435,7 +405,7 @@ export const terms: LegalDoc = {
     },
     {
       h: "Services",
-      p: "webmasters.garden provides web design, web development, e-commerce, and related digital services. The exact scope, timeline, and fees for any project will be agreed in writing (for example by email or proposal) before work begins.",
+      p: "webmasters.garden provides web design, web development, e-commerce, and related digital services. The exact scope, timeline, and fees for any project will be agreed in writing (for example by WhatsApp or a written proposal) before work begins.",
     },
     {
       h: "Quotes and Payments",
@@ -475,7 +445,7 @@ export const terms: LegalDoc = {
     },
     {
       h: "Contact",
-      p: `For questions about these Terms, please contact us: ${PHONE}`,
+      p: `For questions about these Terms, please contact us by phone or WhatsApp: ${PHONE}`,
     },
   ],
 };
